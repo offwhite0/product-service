@@ -1,0 +1,91 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@9.2.0
+2 info using node@v18.19.1
+3 timing npm:load:whichnode Completed in 4ms
+4 timing config:load:defaults Completed in 39ms
+5 timing config:load:file:/usr/share/nodejs/npm/npmrc Completed in 42ms
+6 timing config:load:builtin Completed in 42ms
+7 timing config:load:cli Completed in 30ms
+8 timing config:load:env Completed in 7ms
+9 timing config:load:file:/home/ubuntu/.cache/typescript/6.0/.npmrc Completed in 5ms
+10 timing config:load:project Completed in 29ms
+11 timing config:load:file:/home/ubuntu/.npmrc Completed in 7ms
+12 timing config:load:user Completed in 9ms
+13 timing config:load:file:/etc/npmrc Completed in 15ms
+14 timing config:load:global Completed in 16ms
+15 timing config:load:setEnvs Completed in 33ms
+16 timing config:load Completed in 210ms
+17 timing npm:load:configload Completed in 210ms
+18 timing npm:load:mkdirpcache Completed in 22ms
+19 timing npm:load:mkdirplogs Completed in 10ms
+20 verbose title npm install @types/dot@ts6.0
+21 verbose argv "install" "--ignore-scripts" "@types/dot@ts6.0" "--save-dev" "--user-agent" "typesInstaller/6.0.3"
+22 timing npm:load:setTitle Completed in 23ms
+23 timing config:load:flatten Completed in 30ms
+24 timing npm:load:display Completed in 46ms
+25 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-04-29T02_53_02_202Z-
+26 verbose logfile /home/ubuntu/.npm/_logs/2026-04-29T02_53_02_202Z-debug-0.log
+27 timing npm:load:logFile Completed in 66ms
+28 timing npm:load:timers Completed in 2ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 389ms
+31 silly logfile done cleaning log files
+32 timing config:load:flatten Completed in 2ms
+33 timing arborist:ctor Completed in 4ms
+34 timing idealTree:init Completed in 312ms
+35 timing arborist:ctor Completed in 1ms
+36 http fetch GET 200 https://registry.npmjs.org/@types%2fdot 1087ms (cache miss)
+37 timing idealTree:userRequests Completed in 1146ms
+38 silly idealTree buildDeps
+39 silly fetch manifest @types/dot@1.1.7
+40 silly placeDep ROOT @types/dot@1.1.7 OK for:  want: 1.1.7
+41 timing idealTree:#root Completed in 93ms
+42 timing idealTree:node_modules/@types/dot Completed in 0ms
+43 timing idealTree:buildDeps Completed in 113ms
+44 timing idealTree:fixDepFlags Completed in 3ms
+45 timing idealTree Completed in 1585ms
+46 timing reify:loadTrees Completed in 1597ms
+47 timing reify:diffTrees Completed in 59ms
+48 silly reify moves {}
+49 timing reify:retireShallow Completed in 30ms
+50 timing reify:createSparse Completed in 18ms
+51 timing reify:loadBundles Completed in 0ms
+52 silly audit bulk request {
+52 silly audit   '@types/body-parser': [ '1.19.6' ],
+52 silly audit   '@types/connect': [ '3.4.38' ],
+52 silly audit   '@types/express': [ '5.0.6' ],
+52 silly audit   '@types/express-serve-static-core': [ '5.1.1' ],
+52 silly audit   '@types/http-errors': [ '2.0.5' ],
+52 silly audit   '@types/node': [ '25.6.0' ],
+52 silly audit   '@types/qs': [ '6.15.0' ],
+52 silly audit   '@types/range-parser': [ '1.2.7' ],
+52 silly audit   '@types/react': [ '19.2.14' ],
+52 silly audit   '@types/send': [ '1.2.1' ],
+52 silly audit   '@types/serve-static': [ '2.2.0' ],
+52 silly audit   csstype: [ '3.2.3' ],
+52 silly audit   'types-registry': [ '0.1.767' ],
+52 silly audit   'undici-types': [ '7.19.2' ],
+52 silly audit   '@types/dot': [ '1.1.7' ]
+52 silly audit }
+53 silly tarball no local data for @types/dot@https://registry.npmjs.org/@types/dot/-/dot-1.1.7.tgz. Extracting by manifest.
+54 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 319ms
+55 timing auditReport:getReport Completed in 337ms
+56 silly audit report {}
+57 timing auditReport:init Completed in 0ms
+58 timing reify:audit Completed in 342ms
+59 http fetch GET 200 https://registry.npmjs.org/@types/dot/-/dot-1.1.7.tgz 201ms (cache miss)
+60 timing reifyNode:node_modules/@types/dot Completed in 337ms
+61 timing reify:unpack Completed in 338ms
+62 timing reify:unretire Completed in 0ms
+63 timing build:queue Completed in 4ms
+64 timing build:deps Completed in 5ms
+65 timing build Completed in 8ms
+66 timing reify:build Completed in 15ms
+67 timing reify:trash Completed in 0ms
+68 timing reify:save Completed in 97ms
+69 timing reify Completed in 2361ms
+70 silly ADD node_modules/@types/dot
+71 timing command:install Completed in 2460ms
+72 verbose exit 0
+73 timing npm Completed in 3106ms
+74 info ok

@@ -1,0 +1,7 @@
+2026-04-29 10:47:26.227 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 25ms.
+2026-04-29 10:47:29.058 [info] Started local extension host with pid 9538.
+2026-04-29 10:47:29.786 [info] Started initializing default profile extensions in extensions installation folder. file:///home/ubuntu/.vscode/extensions
+2026-04-29 10:47:33.071 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/ubuntu/.vscode/extensions
+2026-04-29 10:47:51.672 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-29 10:47:53.737 [info] Auto updating outdated extensions. github.copilot-chat
+2026-04-29 10:47:56.573 [info] [perf] Render performance baseline is 214ms

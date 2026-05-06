@@ -1,0 +1,10 @@
+2026-05-06 10:39:36.130 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 34ms.
+2026-05-06 10:39:36.242 [warning] Creation of workbench contribution 'workbench.contrib.configurationDefaultOverridesContribution' took 28ms.
+2026-05-06 10:39:39.538 [info] Started local extension host with pid 3257.
+2026-05-06 10:40:23.200 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-05-06 10:40:23.256 [error] Error: Fetch timeout: 20000ms
+    at xOo (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4895:50875)
+    at async qpt.logAndRequest (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10285)
+    at async M$e.doFetchAlerts (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5272:7988)
+    at async M$e.fetchAlerts (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5272:7896)
+2026-05-06 10:40:26.457 [info] [perf] Render performance baseline is 82ms

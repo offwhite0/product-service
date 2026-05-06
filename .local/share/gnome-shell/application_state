@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="firefox_firefox.desktop" score="11" last-seen="1778037182"/>
+    <application id="code_code.desktop" score="547" last-seen="1778038594"/>
+    <application id="org.gnome.Terminal.desktop" score="347" last-seen="1778038578"/>
+    <application id="org.gnome.Nautilus.desktop" score="17" last-seen="1777432497"/>
+    <application id="org.gnome.Settings.desktop" score="0" last-seen="1777431087"/>
+  </context>
+</application-state>
